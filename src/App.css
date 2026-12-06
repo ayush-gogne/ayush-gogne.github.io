@@ -1,26 +1,19 @@
 :root {
-    /* Silver homepage */
+    /* Backgrounds */
     --background: #C5CAD0;
-    --silver-light: #D8DCE0;
-    --silver-dark: #929BA5;
+    --background-secondary: #24231F;
+    --background-card: #2D2B26;
 
-    /* Dark sections */
-    --navbar-background: #17191C;
-    --section-background: #17191C;
-    --background-secondary: #20242A;
-    --background-card: #252B33;
-
-    /* Typography */
-    --text-primary: #F0EEE8;
-    --text-secondary: #B9BEC4;
-    --hero-text: #17191C;
+    /* Text */
+    --text-primary: #EAE4D8;
+    --text-secondary: #C5BBAA;
 
     /* Accents */
-    --accent: #A65345;
-    --accent-hover: #C16A58;
+    --accent: #A85F45;
+    --accent-hover: #C17B5D;
 
     /* Borders */
-    --border: #414A53;
+    --border: #49443C;
 }
 
 * {
