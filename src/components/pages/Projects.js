@@ -19,16 +19,16 @@ function Projects() {
 
                     <CardItem
                       src="/network.webp"
-                      text="Portfolio Website"
-                      label="React, JavaScript, HTML, CSS, GitHub Pages"
-                      path="https://github.com/ayush-gogne/ayush-gogne.github.io"
+                      text="Cellular Automata Simulator"
+                      label="Java, Java Runtime Environment"
+                      path="https://drive.google.com/file/d/1Sk2aTjPa4c_qQZSDgMO1Lcd2PRz50M71/view?usp=drive_link"
                     />
 
                     <CardItem
                       src="/network.webp"
-                      text="Cellular Automata Simulator"
-                      label="Java, Java Runtime Environment"
-                      path="https://drive.google.com/file/d/1Sk2aTjPa4c_qQZSDgMO1Lcd2PRz50M71/view?usp=drive_link"
+                      text="Portfolio Website"
+                      label="React, JavaScript, HTML, CSS, GitHub Pages"
+                      path="https://github.com/ayush-gogne/ayush-gogne.github.io"
                     />
 
                 </ul>
