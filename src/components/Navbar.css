@@ -1,11 +1,5 @@
 .navbar {
-    background: linear-gradient(
-        90deg,
-        #071426 0%,
-        #0b1f3a 50%,
-        #102a4d 100%
-    );
-
+    background: var(--background);
     height: 80px;
     display: flex;
     justify-content: center;
@@ -24,7 +18,7 @@
 }
 
 .navbar-title {
-    color: #fff;
+    color: var(--text-primary);
     justify-self: start;
     margin-left: 20px;
     cursor: pointer;
@@ -55,7 +49,7 @@
 }
 
 .nav-links {
-    color: #fff;
+    color: var(--text-primary);
     display: flex;
     align-items: center;
     text-decoration: none;
@@ -64,7 +58,7 @@
 }
 
 .nav-linked {
-    color: #fff;
+    color: var(--text-primary);
     display: flex;
     align-items: center;
     text-decoration: none;
@@ -74,7 +68,8 @@
 }
 
 .nav-links:hover {
-    border-bottom: 4px solid #fff;
+    border-bottom: 4px solid var(--accent);
+    color: var(--accent-hover);
     transition: all 0.2s ease-out;
 }
 
@@ -84,7 +79,7 @@
 }
 
 .fa-bars {
-    color: #fff;
+    color: var(--text-primary);
 }
 
 .nav-links-mobile {
