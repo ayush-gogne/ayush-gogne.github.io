@@ -1,3 +1,17 @@
+:root {
+    --background: #171715;
+    --background-secondary: #24231F;
+    --background-card: #2D2B26;
+
+    --text-primary: #EAE4D8;
+    --text-secondary: #C5BBAA;
+
+    --accent: #A85F45;
+    --accent-hover: #C17B5D;
+
+    --border: #49443C;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
