@@ -3,7 +3,7 @@
     background: var(--section-background);
 }
 
-h1 {
+.cards h1 {
     color: var(--text-primary);
     margin-top: -10px;
     text-align: center;
