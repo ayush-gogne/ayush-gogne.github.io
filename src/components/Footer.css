@@ -51,6 +51,13 @@
     background-color: var(--accent-hover);
 }
 
+.footer-left p,
+.footer-left p2,
+.footer-center,
+.footer-center a,
+.footer-right p {
+    color: var(--text-primary);
+}
 .footer-right {
     display: flex;
     align-items: center;
