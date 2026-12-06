@@ -1,5 +1,5 @@
 :root {
-    --primary: #4cc9f0;
+    --primary: #A85F45;
 }
 
 .btn {
@@ -12,7 +12,7 @@
 
 .btn--primary {
     background-color: var(--primary);
-    color: #071426;
+    color: #EAE4D8;
     border: 1px solid var(--primary);
 }
 
