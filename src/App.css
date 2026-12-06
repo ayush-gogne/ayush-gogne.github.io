@@ -1,19 +1,26 @@
 :root {
-    /* Backgrounds */
+    /* Homepage — silver */
     --background: #C5CAD0;
-    --background-secondary: #24231F;
-    --background-card: #2D2B26;
+    --silver-light: #D8DCE0;
+    --silver-dark: #929BA5;
 
-    /* Text */
-    --text-primary: #EAE4D8;
-    --text-secondary: #C5BBAA;
+    /* Navbar and dark sections */
+    --navbar-background: #17191C;
+    --section-background: #17191C;
+    --background-secondary: #20242A;
+    --background-card: #252B33;
+
+    /* Typography */
+    --text-primary: #F0EEE8;
+    --text-secondary: #B9BEC4;
+    --hero-text: #17191C;
 
     /* Accents */
-    --accent: #A85F45;
-    --accent-hover: #C17B5D;
+    --accent: #A65345;
+    --accent-hover: #C16A58;
 
     /* Borders */
-    --border: #49443C;
+    --border: #414A53;
 }
 
 * {
@@ -34,29 +41,20 @@
     font-size: 3rem;
 }
 
-.services {
-    background-image: url('../public/img-2.jpg');
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    color: #fff;
-    font-size: 100px;
+.home {
+    background: linear-gradient(
+        135deg,
+        var(--silver-light),
+        var(--background),
+        var(--silver-dark)
+    );
+    color: var(--hero-text);
 }
 
-.products {
-    background-image: url('../public/img-1.jpg');
-    background-position: center;
-    background-size: fill;
-    background-repeat: no-repeat;
-    color: #fff;
-    font-size: 100px;
-}
-
+.services,
+.products,
 .sign-up {
-    background-image: url('../public/img-8.jpg');
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    color: #fff;
-    font-size: 100px;
+    background: var(--section-background);
+    color: var(--text-primary);
+    font-size: 3rem;
 }
