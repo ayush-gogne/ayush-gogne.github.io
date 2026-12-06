@@ -1,10 +1,10 @@
 .cards {
     padding: 4rem;
-    background: var(--background);
+    background: var(--section-background);
 }
 
 h1 {
-    color: #fff;
+    color: var(--text-primary);
     margin-top: -10px;
     text-align: center;
 }
@@ -47,8 +47,13 @@ h1 {
     width: 300px;
     max-width: calc(100% - 2rem);
     box-sizing: border-box;
+    transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
+.cards-item:hover {
+    transform: translateY(-4px);
+    border-color: var(--silver-dark);
+}
 .cards-item-link {
     display: flex;
     flex-flow: column;
