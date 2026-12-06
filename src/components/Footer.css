@@ -2,7 +2,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: var(--navbar-background);
+    background-color: var(--accent);
     color: var(--text-primary);
     border-top: 1px solid var(--border);
     padding: 20px 0;
@@ -37,10 +37,18 @@
     padding-left: 15%;
 }
 
-.footer-btn{
+.footer-btn {
     display: flex;
     align-items: center;
     justify-content: center;
+    background-color: var(--navbar-background);
+    color: var(--text-primary);
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.footer-btn:hover {
+    background-color: var(--background-secondary);
 }
 
 .footer-right {
