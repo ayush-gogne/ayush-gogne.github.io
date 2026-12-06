@@ -175,6 +175,10 @@
         color: #fff;
         font-size: 2rem;
     }
+    .fa-github,
+    .fa-linkedin {
+    color: var(--accent);
+    }
 
     .nav-links-mobile {
         display: block;
