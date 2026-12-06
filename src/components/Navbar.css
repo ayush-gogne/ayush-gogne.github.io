@@ -17,6 +17,11 @@
     max-width: 1500px;
 }
 
+.fa-github,
+.fa-linkedin {
+    color: var(--accent);
+}
+
 .navbar-title {
     color: var(--text-primary);
     justify-self: start;
@@ -174,10 +179,6 @@
     .fa-times {
         color: #fff;
         font-size: 2rem;
-    }
-    .fa-github,
-    .fa-linkedin {
-    color: var(--accent);
     }
 
     .nav-links-mobile {
