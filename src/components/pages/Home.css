@@ -22,7 +22,7 @@
     width: 100%;
 }
 .hero-text {
-    color: var(--text-primary);
+    color: var(--hero-text);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -48,7 +48,7 @@
     width: 66%;
     height: 10vh;
     text-align: center;
-    color: var(--text-secondary);
+    color: var(--hero-text);
 }
 
 .hero-text p2 {
@@ -58,7 +58,7 @@
     text-align: center;
     width: 100%;
     white-space: nowrap;
-    color: #aebed0;
+    color: #414A53;
 }
 
 .hero-code {
@@ -75,9 +75,9 @@ code {
     font-family: 'Source Code Pro', monospace;
     border-radius: .3rem;
     padding: 4px 5px 5px;
-    background-color: var(--background-card);
-    color: var(--text-primary);
-    border: 1px solid var(--border);
+    background-color: var(--silver-light);
+    color: var(--hero-text);
+    border: 1px solid var(--silver-dark);
 }
 
 .hero-btn {
@@ -103,10 +103,12 @@ code {
 /* animation */
 
 .area {
-    background: var(--background);
-    width: 100%;
-    height: calc(90vh);
-}
+    background: linear-gradient(
+        135deg,
+        var(--silver-light),
+        var(--background),
+        var(--silver-dark)
+    );
 
 .circles {
     position: absolute;
@@ -123,8 +125,8 @@ code {
     list-style: none;
     width: 20px;
     height: 20px;
-    background: rgba(168, 95, 69, 0.12);
-    border: 1px solid rgba(168, 95, 69, 0.15);
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(65, 74, 83, 0.18);
     animation: animate 25s linear infinite;
     bottom: -150px;
 }
