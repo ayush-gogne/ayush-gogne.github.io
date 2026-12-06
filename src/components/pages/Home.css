@@ -109,6 +109,9 @@ code {
         var(--background),
         var(--silver-dark)
     );
+    width: 100%;
+    height: calc(90vh);
+}
 
 .circles {
     position: absolute;
