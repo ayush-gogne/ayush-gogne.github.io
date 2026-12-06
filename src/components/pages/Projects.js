@@ -26,6 +26,13 @@ function Projects() {
 
                     <CardItem
                       src="/network.webp"
+                      text="Hawk Hub Web Application"
+                      label="HTML, CSS, JavasScript, Firebase, Google Maps API"
+                      path="https://drive.google.com/file/d/1O625xN9jPDg8g8_kLn0_idpcuCUdoK1f/view?usp=drive_link"
+                    />
+
+                    <CardItem
+                      src="/network.webp"
                       text="Portfolio Website"
                       label="React, JavaScript, HTML, CSS, GitHub Pages"
                       path="https://github.com/ayush-gogne/ayush-gogne.github.io"
