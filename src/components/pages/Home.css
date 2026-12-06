@@ -22,7 +22,7 @@
     width: 100%;
 }
 .hero-text {
-    color: white;
+    color: var(--text-primary);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -38,7 +38,7 @@
 .hero-text h1 span {
     display: inline-block;
     white-space: normal;
-    color: #4cc9f0;
+    color: var(--accent);
 }
 
 .hero-text p {
@@ -48,7 +48,7 @@
     width: 66%;
     height: 10vh;
     text-align: center;
-    color: #c3cfdd;
+    color: var(--text-secondary);
 }
 
 .hero-text p2 {
@@ -75,11 +75,9 @@ code {
     font-family: 'Source Code Pro', monospace;
     border-radius: .3rem;
     padding: 4px 5px 5px;
-
-    background-color: #102a4d;
-    color: #dbe8f5;
-
-    border: 1px solid rgba(76, 201, 240, 0.15);
+    background-color: var(--background-card);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
 }
 
 .hero-btn {
@@ -105,13 +103,7 @@ code {
 /* animation */
 
 .area {
-    background: linear-gradient(
-        135deg,
-        #071426 0%,
-        #0b1f3a 55%,
-        #102a4d 100%
-    );
-
+    background: var(--background);
     width: 100%;
     height: calc(90vh);
 }
