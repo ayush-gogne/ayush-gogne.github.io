@@ -68,6 +68,7 @@
     height: 0;
     padding-top: 56.25%;
     overflow: hidden;
+    border-radius: 14px 14px 0 0;
 }
 
 .cards-item-pic-wrap::after {
@@ -97,6 +98,7 @@
     max-height: 100%;
     object-fit: cover;
     transition: all 0.2s linear;
+    border-radius: 14px 14px 0 0;
 }
 
 .cards-item-img:hover {
