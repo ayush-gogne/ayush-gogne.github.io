@@ -13,11 +13,11 @@ function Home() {
             
                 <div className="hero-text">
                     <h1>Hello! My name is <span>Ayush Gogne</span></h1>
-                    <p>Enjoy exploring my evolving portfolio of software projects and creative experiments.
+                    <p>Enjoy exploring my evolving portfolio of software projects and creative experiments!
                     </p>
 
                     <div className="programming-section">
-                        <p>I work with several programming languages, including:</p>
+                        <p>I work with several programming languages.</p>
 
                         <div className="hero-code">
                             {arr.map((item, index) => (
