@@ -12,12 +12,12 @@ function Home() {
             <div class="area">
             
                 <div className="hero-text">
-                    <h1>Hi, my name is <span>Ayush Gogne</span></h1>
-                    <p>I am a BSc. Computer Science graduate of Wilfrid Laurier University.
+                    <h1>Hello! My name is <span>Ayush Gogne</span></h1>
+                    <p>Welcome to my website! Enjoy exploring my evolving portfolio of software projects and creative experiments.
                     </p>
 
                     <div className="programming-section">
-                        <p>Proficient in several programming languages</p>
+                        <p>I am proficient in several programming languages including:</p>
 
                         <div className="hero-code">
                             {arr.map((item, index) => (
