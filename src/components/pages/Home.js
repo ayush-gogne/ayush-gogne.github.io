@@ -17,7 +17,7 @@ function Home() {
                     </p>
 
                     <div className="programming-section">
-                        <p>I work with several programming languages</p>
+                        <p>I work with several programming languages!</p>
 
                         <div className="hero-code">
                             {arr.map((item, index) => (
